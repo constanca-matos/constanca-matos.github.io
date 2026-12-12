@@ -1,144 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Constança Matos — Business Analytics</title>
-<meta name="description" content="Portfolio of academic and applied projects in business analytics, machine learning, business intelligence, and process optimization.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Constança Matos | Process optimisation, BI & AI</title>
+<meta name="description" content="Business analytics student. Process optimisation, Power BI and machine learning projects with measurable results.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1210;--bg2:#131b18;--line:#22302a;--fg:#e8f1ec;--mute:#93a69d;--mint:#7df2c6;--lime:#d6ff4f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,18,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:700;letter-spacing:.2px}.logo span{color:var(--mint)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--mute)}
+nav ul a:hover{color:var(--fg)}
+.hero{padding:96px 24px 72px;display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;color:var(--lime);border:1px solid var(--line);padding:6px 14px;border-radius:99px;margin-bottom:24px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;font-weight:700;letter-spacing:-1.2px}
+h1 em{font-style:normal;color:var(--mint)}
+.lead{color:var(--mute);font-size:18px;margin:24px 0 36px;max-width:560px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:13px 26px;border-radius:99px;font-weight:600;font-size:15px;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:var(--mint);color:#06130d;border-color:var(--mint)}
+.btn.primary:hover{background:var(--lime);border-color:var(--lime)}
+.btn:not(.primary):hover{border-color:var(--mint);color:var(--mint)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:22px}
+.stat b{display:block;font-size:30px;line-height:1.1;color:var(--lime);font-weight:700}
+.stat span{font-size:13px;color:var(--mute)}
+.strip{border-block:1px solid var(--line);padding:22px 0;color:var(--mute);font-size:15px}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px 36px}
+.strip b{color:var(--fg);font-weight:600}
+section{padding:96px 0}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.6px;margin-bottom:12px}
+h2 small{display:block;font-size:13px;font-weight:500;color:var(--mint);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px}
+.sub{color:var(--mute);max-width:620px;margin-bottom:48px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.skill{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:28px}
+.skill h3{font-size:18px;margin-bottom:8px;color:var(--mint)}
+.skill p{color:var(--mute);font-size:15px}
+.skill .tags{margin-top:16px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags span{font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:99px;color:var(--mute)}
+.project{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:40px 0;border-top:1px solid var(--line)}
+.project:nth-child(even) .shot{order:2}
+.shot{background:var(--bg2);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.shot img{display:block;width:100%;height:auto}
+.num{font-size:13px;color:var(--lime);font-weight:600;letter-spacing:1.5px}
+.project h3{font-size:28px;letter-spacing:-.4px;margin:6px 0 12px}
+.project p{color:var(--mute);margin-bottom:16px}
+.project ul{list-style:none;margin-bottom:20px}
+.project li{padding:6px 0 6px 22px;position:relative;font-size:15px}
+.project li::before{content:"";position:absolute;left:0;top:15px;width:8px;height:8px;border-radius:50%;background:var(--mint)}
+.project .links{display:flex;gap:18px;margin-top:22px;font-size:14px;font-weight:600}
+.project .links a{color:var(--mint);border-bottom:1px solid transparent}.project .links a:hover{border-color:var(--mint)}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p{color:var(--mute);margin-bottom:16px}
+.about p b{color:var(--fg)}
+.timeline{list-style:none;border-left:1px solid var(--line);padding-left:26px}
+.timeline li{margin-bottom:26px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-32px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--lime)}
+.timeline b{display:block}.timeline span{color:var(--mute);font-size:14px}
+.contact{text-align:center;background:var(--bg2);border:1px solid var(--line);border-radius:28px;padding:72px 24px}
+.contact p{color:var(--mute);margin:12px auto 32px;max-width:480px}
+.contact .btns{justify-content:center}
+footer{padding:36px 0;text-align:center;color:var(--mute);font-size:13px}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+@media(max-width:860px){.hero,.project,.about{grid-template-columns:1fr}.project:nth-child(even) .shot{order:0}.cards{grid-template-columns:1fr}nav ul{display:none}.hero{padding-top:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
 <body>
+<nav><div class="wrap"><a href="#top" class="logo">Constança<span>.</span>Matos</a>
+<ul><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 
-<header class="topbar">
-  <span class="topbar__name">Constança Matos</span>
-  <nav class="topbar__nav">
-    <a href="#work">Work</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="wrap hero" id="top">
+<div>
+<span class="eyebrow">MSc Business Analytics · Lisbon</span>
+<h1>I turn messy processes and data into <em>measurable</em> improvements.</h1>
+<p class="lead">Process optimisation, BI dashboards and machine learning, plus AI tooling for consulting teams. Below are three projects with the numbers behind them.</p>
+<div class="btns"><a class="btn primary" href="#projects">See my projects</a><a class="btn" href="https://github.com/constanca-matos">GitHub</a><a class="btn" href="https://www.linkedin.com/in/constan%C3%A7a-p-matos">LinkedIn</a></div>
+</div>
+<div class="stats" aria-label="Project highlights">
+<div class="stat"><b>−98%</b><span>simulated order cycle time (172 → 3.6 min)</span></div>
+<div class="stat"><b>14</b><span>Power BI dashboards on a star schema</span></div>
+<div class="stat"><b>11</b><span>interpretable lifestyle segments</span></div>
+<div class="stat"><b>≈0.81</b><span>F1-macro, Gradient Boosting (validation)</span></div>
+</div>
 </header>
 
-<section class="hero">
-  <div class="hero__inner">
-    <h1 class="hero__title">Constança Matos</h1>
-    <p class="hero__tagline">Business Analytics — turning data into decisions worth acting on.</p>
-    <ul class="ticker" aria-label="Project result highlights">
-      <li><span class="ticker__num">124%</span><span class="ticker__label">projected ROI</span></li>
-      <li><span class="ticker__num">98%</span><span class="ticker__label">faster cycle time</span></li>
-      <li><span class="ticker__num">11</span><span class="ticker__label">lifestyle clusters</span></li>
-      <li><span class="ticker__num">27</span><span class="ticker__label">countries analyzed</span></li>
-    </ul>
-    <a class="hero__cta" href="#work">See the work ↓</a>
-  </div>
-</section>
+<div class="strip"><div class="wrap">
+<div><b>Studying</b> · MSc Business Analytics, NOVA SBE</div>
+<div><b>Working</b> · Digital Delivery working student, Efficio</div>
+<div><b>Leading</b> · Chair of the General Assembly, Junior Data Consulting</div>
+</div></div>
 
-<section id="about" class="about">
-  <div class="about__bio">
-    <h2 class="section-label">About</h2>
-    <p>BSc in Information Management from NOVA IMS (16/20), including a semester abroad in Rome. Now an MSc student in Business Analytics at NOVA SBE. My work sits at the intersection of statistics, machine learning, and business process design — I'm most interested in using data and AI for process optimization, decision-making, and predictive modelling.</p>
-    <p><a href="https://www.linkedin.com/in/constança-p-matos/" target="_blank" rel="noopener">LinkedIn ↗</a></p>
-  </div>
-  <div class="about__skills">
-    <h2 class="section-label">Skills</h2>
-    <dl class="ledger-list">
-      <div class="ledger-list__row">
-        <dt>Technical</dt>
-        <dd>Python, R, SQL, Statistics, Power BI</dd>
-      </div>
-      <div class="ledger-list__row">
-        <dt>Business Intelligence</dt>
-        <dd>Power Query, DAX, Data Visualization</dd>
-      </div>
-      <div class="ledger-list__row">
-        <dt>Process</dt>
-        <dd>Bizagi, Business Process Management, Process Mining (Celonis)</dd>
-      </div>
-      <div class="ledger-list__row">
-        <dt>Languages</dt>
-        <dd>Portuguese (native), English (C2), Italian (A1)</dd>
-      </div>
-    </dl>
-  </div>
-</section>
+<section id="projects"><div class="wrap">
+<h2><small>Selected work</small>Projects</h2>
+<p class="sub">University projects, each with the report, the method and the limitations written down.</p>
 
-<section id="work" class="work">
-  <h2 class="section-label">Projects</h2>
+<article class="project">
+<div class="shot"><img src="assets/bpm.jpg" alt="Bar charts comparing AS-IS and TO-BE cycle time, resource waiting and technician utilisation"></div>
+<div><span class="num">01 · PROCESS OPTIMISATION</span>
+<h3>Caring Pharmacy: process redesign</h3>
+<p>Modelled a pharmacy's order-to-cash process in BPMN, found the root causes of long waits and redesigned it.</p>
+<ul><li>Average cycle time <b>172.4 → 3.6 min</b> in Bizagi simulation (220 orders/day)</li><li>Technician utilisation from <b>99.7% to 87.9%</b></li><li>Value-added, waste, issue register and why-why analysis, then financial case (ROI ≈ 124%, on stated assumptions)</li></ul>
+<div class="tags"><span>BPMN</span><span>Bizagi</span><span>Simulation</span><span>Lean</span></div>
+<div class="links"><a href="https://github.com/constanca-matos/bpm-caring-pharmacy">Repository →</a><a href="https://github.com/constanca-matos/bpm-caring-pharmacy/blob/main/report/BPM-Project-Report.pdf">Report (PDF) →</a></div></div>
+</article>
 
-  <article class="project">
-    <div class="project__meta">
-      <span class="project__year">2026</span>
-      <span class="project__grade">18/20</span>
-    </div>
-    <div class="project__body">
-      <p class="project__category">Business Process Management</p>
-      <h3 class="project__title">Caring Pharmacy — Order-to-Cash Redesign</h3>
-      <p class="project__desc">Co-led a three-person consulting simulation to diagnose and redesign a pharmacy chain's order-to-cash process. Modeled the AS-IS workflow in Bizagi across three BPMN levels, diagnosed a 99.66%-utilized technician bottleneck through discrete-event simulation, and redesigned the process around ERP integration, barcode automation, and AI-driven predictive inventory.</p>
-      <p class="project__results"><span>98% faster average cycle time</span><span>124% projected ROI</span></p>
-      <p class="project__tools">Tools: Bizagi Modeler</p>
-      <p class="project__links"><a href="https://github.com/constancamatos/bpm-caring-pharmacy">
-    Repository
-</a>
-</a>
-    </div>
-  </article>
+<article class="project">
+<div class="shot"><img src="assets/bi.jpg" alt="Power BI dashboard of Bitcoin price over time with KPIs"></div>
+<div><span class="num">02 · BUSINESS INTELLIGENCE</span>
+<h3>Unraveling Bitcoin: Power BI</h3>
+<p>A 14-dashboard report relating Bitcoin to GDP, inflation, regulation, sentiment and institutional investment, 2013–2023.</p>
+<ul><li>Star-schema model with date and geography dimensions, <b>60+ DAX measures</b></li><li>Data from 10 public sources, tweet sentiment scored in Python</li><li>Simulated consulting engagement; limitations (e.g. a borrowed forecast dataset) stated openly</li></ul>
+<div class="tags"><span>Power BI</span><span>DAX</span><span>Data modelling</span><span>Storytelling</span></div>
+<div class="links"><a href="https://github.com/constanca-matos/bitcoin-business-intelligence">Repository →</a><a href="https://github.com/constanca-matos/bitcoin-business-intelligence/blob/main/report/Bitcoin-BI-Report.pdf">Report (PDF) →</a></div></div>
+</article>
 
-  <article class="project">
-    <div class="project__meta">
-      <span class="project__year">2025</span>
-      <span class="project__grade">17.2/20</span>
-    </div>
-    <div class="project__body">
-      <p class="project__category">Machine Learning</p>
-      <h3 class="project__title">Global Lifestyle Analysis (WHO-LIFE)</h3>
-      <p class="project__desc">Built an end-to-end ML pipeline segmenting global lifestyle patterns across financial, wellness, and socio-demographic variables. Tested five classification approaches under GridSearch and F1 Macro scoring, then translated the strongest model into a policy-oriented action plan for public-health interventions.</p>
-      <p class="project__results"><span>11 interpretable clusters</span><span>5 models benchmarked</span></p>
-      <p class="project__tools">Tools: Python, scikit-learn, Jupyter Notebooks</p>
-      <p class="project__links"><a href="#">Repository ↗</a> <a href="#">Report (PDF) ↗</a></p>
-    </div>
-  </article>
+<article class="project">
+<div class="shot"><img src="assets/ml.jpg" alt="Bar chart comparing F1 macro scores of five machine learning models"></div>
+<div><span class="num">03 · MACHINE LEARNING</span>
+<h3>WHO-LIFE: lifestyle prediction and segmentation</h3>
+<p>Kaggle-style 3-class classification (Health-Conscious, Investor, Fitness Enthusiast) plus a three-perspective clustering of global lifestyles.</p>
+<ul><li>Gradient Boosting <b>0.81 macro-F1</b> on 1,665 held-out citizens, 5 models grid-searched</li><li>Robust cleaning: KNN imputation, RobustScaler, multi-method feature selection</li><li>Financial, wellness and socio-demographic clusters combined into <b>11 segments</b></li></ul>
+<div class="tags"><span>Python</span><span>scikit-learn</span><span>Clustering</span><span>Feature selection</span></div>
+<div class="links"><a href="https://github.com/constanca-matos/who-life-lifestyle-ml">Repository →</a><a href="https://github.com/constanca-matos/who-life-lifestyle-ml/blob/main/report/WHO-LIFE-ML-Report.pdf">Report (PDF) →</a></div></div>
+</article>
+</div></section>
 
-  <article class="project">
-    <div class="project__meta">
-      <span class="project__year">2025</span>
-      <span class="project__grade">16/20</span>
-    </div>
-    <div class="project__body">
-      <p class="project__category">Business Intelligence</p>
-      <h3 class="project__title">World Bank Report — Unraveling Bitcoin</h3>
-      <p class="project__desc">Designed a star-schema data model integrating 14+ sources (IMF, World Bank, CoinGecko, Twitter API) and built a 14-dashboard Power BI solution translating macroeconomic and Bitcoin-market signals into executive-ready insights, including a custom sentiment-analysis pipeline built from raw Twitter data.</p>
-      <p class="project__results"><span>14 dashboards</span><span>14+ data sources integrated</span></p>
-      <p class="project__tools">Tools: Power BI, Power Query (M), DAX, Python</p>
-      <p class="project__links"><a href="#">Report (PDF) ↗</a></p>
-    </div>
-  </article>
+<section id="skills" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+<h2><small>What I work with</small>Skills</h2>
+<p class="sub">Grouped by the kind of problem they solve.</p>
+<div class="cards">
+<div class="skill" style="background:var(--bg)"><h3>Process optimisation</h3><p>Mapping, diagnosing and redesigning processes, then testing the redesign before it is built.</p><div class="tags"><span>BPMN 2.0</span><span>Bizagi</span><span>Process simulation</span><span>Root-cause analysis</span></div></div>
+<div class="skill" style="background:var(--bg)"><h3>BI &amp; analytics</h3><p>Data models and dashboards that answer a business question, not just display data.</p><div class="tags"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span></div></div>
+<div class="skill" style="background:var(--bg)"><h3>ML &amp; AI tooling</h3><p>Predictive models, segmentation and internal AI tools for consulting teams.</p><div class="tags"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>RapidMiner</span></div></div>
+</div></div></section>
 
-  <article class="project">
-    <div class="project__meta">
-      <span class="project__year">2025</span>
-      <span class="project__grade">16/20</span>
-    </div>
-    <div class="project__body">
-      <p class="project__category">Data Analysis</p>
-      <h3 class="project__title">Mental Health &amp; Life Satisfaction Across the EU</h3>
-      <p class="project__desc">Analyzed socio-economic, health, and digitalization indicators across 27 EU countries using Eurostat data spanning 2015–2022. Applied Factor Analysis and Hierarchical/K-means Clustering to identify and track distinct well-being profiles over time.</p>
-      <p class="project__results"><span>27 countries</span><span>3 survey years</span></p>
-      <p class="project__tools">Tools: Google Sheets, SAS Studio</p>
-      <p class="project__links"><a href="#">Report (PDF) ↗</a></p>
-    </div>
-  </article>
-</section>
+<section id="about"><div class="wrap about">
+<div><h2><small>About</small>Analytical by training, practical by habit</h2>
+<p>I am an <b>MSc Business Analytics</b> student at NOVA SBE, after a BSc at NOVA IMS. I like work where a diagnosis becomes a decision: a bottleneck found, a model validated, a dashboard someone actually uses.</p>
+<p>At <b>Efficio</b> I work in the Digital Delivery team alongside senior consultants, building, improving and maintaining internal AI tools and collecting feedback from their users. At <b>Junior Data Consulting</b> I chair the General Assembly of a student-run junior enterprise.</p></div>
+<ul class="timeline">
+<li><b>Working student, Digital Delivery · Efficio</b><span>Since Oct 2026 · internal AI tools</span></li>
+<li><b>Chair of the General Assembly · Junior Data Consulting</b><span>Since mid-2026 · previously Partnerships &amp; Expansion Director</span></li>
+<li><b>MSc Business Analytics · NOVA SBE</b><span>In progress</span></li>
+<li><b>BSc · NOVA IMS</b><span>BPM, BI and ML projects above</span></li>
+</ul></div></section>
 
-<footer id="contact" class="footer">
-  <p class="footer__cta">Let's talk about data, process, or both.</p>
-  <p class="footer__links">
-    <a href="mailto:constancamatos23@outlook.com">constancamatos23@outlook.com</a>
-    <a href="https://www.linkedin.com/in/constança-p-matos/" target="_blank" rel="noopener">LinkedIn</a>
-  </p>
-  <p class="footer__loc">Lisbon, Portugal</p>
-</footer>
-
+<section id="contact"><div class="wrap"><div class="contact">
+<h2>Let's talk</h2>
+<p>Looking for roles in process optimisation, AI consulting, BI and predictive modelling.</p>
+<div class="btns"><a class="btn primary" href="https://www.linkedin.com/in/constan%C3%A7a-p-matos">Message me on LinkedIn</a><a class="btn" href="https://github.com/constanca-matos">See the code</a></div>
+</div></div></section>
+<footer>© Constança Matos · Project figures come from the linked reports; costs in the BPM project are stated assumptions.</footer>
 </body>
 </html>
