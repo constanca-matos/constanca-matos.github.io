@@ -22,7 +22,7 @@ h1,h2,h3{font-weight:700;letter-spacing:-.032em;line-height:.98}
 /* nav */
 nav.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px}
 .logo{font-weight:700;font-size:21px;letter-spacing:-.03em}
-nav.top .links{display:flex;gap:30px;font-size:13.5px}
+nav.top .links{display:flex;gap:clamp(14px,2vw,28px);font-size:13.5px;white-space:nowrap}
 nav.top .links a{position:relative}
 nav.top .links a.on::after{content:"";position:absolute;left:50%;bottom:-10px;width:4px;height:4px;border-radius:50%;background:var(--ink);transform:translateX(-50%)}
 nav.top .r{justify-self:end}
@@ -125,7 +125,7 @@ footer nav{display:flex;gap:22px}
  <div class="in">
   <nav class="top">
    <a class="logo" href="#top">Constança Matos</a>
-   <div class="links"><a href="#top" class="on">Home</a><a href="#services">Services</a><a href="#cases">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+   <div class="links"><a href="#top" class="on">Home</a><a href="#services">What I do</a><a href="#how">How I work</a><a href="#cases">Cases</a><a href="#results">Results</a><a href="#about">About</a><a href="#contact">Connect</a></div>
    <div class="r"><a class="btn" href="#contact">Let's talk &nbsp;→</a></div>
   </nav>
 
